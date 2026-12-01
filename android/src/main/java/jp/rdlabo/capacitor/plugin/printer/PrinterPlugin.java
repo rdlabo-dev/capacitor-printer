@@ -199,8 +199,7 @@ public class PrinterPlugin extends Plugin {
                 } else {
                     callback.onWriteFinished(new android.print.PageRange[] { android.print.PageRange.ALL_PAGES });
                 }
-            })
-                .start();
+            }).start();
         }
 
         @Override
